@@ -1,5 +1,5 @@
 [project]
-name = "d39-sql"
+name = "d40-pymongo"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -7,10 +7,12 @@ authors = [
     { name = "Fridolph", email = "249121486@qq.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pymongo>=4.20.3",
+]
 
 [project.scripts]
-d39-sql = "d39_sql:main"
+d40-pymongo = "d40_pymongo:main"
 
 [build-system]
 requires = ["uv_build>=0.12.21,<0.13.0"]
